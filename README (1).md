@@ -55,6 +55,5 @@ order fulfilment, and sales-channel contribution.
 
 ------------------------------------------------------------------------
 
-**Note:** This README describes the dashboard visible in the project
-screenshot. Exact calculations, data definitions, and source-data
-details depend on the Excel workbook.
+## dashboard preview
+![store annual report dashboard]()
