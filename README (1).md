@@ -56,4 +56,4 @@ order fulfilment, and sales-channel contribution.
 ------------------------------------------------------------------------
 
 ## dashboard preview
-![store annual report dashboard](dashboard.png)
+![store annual report dashboard](https://github.com/rachna160/Store_Annual_Report/blob/main/dashboard%20.png)
